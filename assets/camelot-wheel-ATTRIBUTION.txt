@@ -1,0 +1,8 @@
+Camelot Wheel artwork and harmonic relationship data
+Source: https://github.com/mxmilkiib/camelot-wheel
+Source commit: 765dd6ba9c092883c87e8bd9fb35c83cdc74c7c0
+Original artwork: src/images/cm-main.svg
+Original relationship data: src/components/camelot-data.js
+License: MIT; see camelot-wheel-LICENSE.txt
+
+Automixxx changes: generic local font fallbacks, native Qt rendering and interaction, localized interface text, and the documented Compatible + Energy Boost union correction.

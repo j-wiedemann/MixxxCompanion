@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title description">
+  <title id="title">Playlist optimizer</title>
+  <desc id="description">A playlist with a spark, representing automatic track ordering.</desc>
+  <defs>
+    <linearGradient id="accent" x1="12" y1="50" x2="54" y2="12" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#45dfc1"/>
+      <stop offset="0.52" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#243552"/>
+  <rect x="2.5" y="2.5" width="59" height="59" rx="13.5" fill="none" stroke="#41516d"/>
+  <circle cx="14" cy="19" r="3" fill="#45dfc1"/>
+  <circle cx="14" cy="32" r="3" fill="#60a5fa"/>
+  <circle cx="14" cy="45" r="3" fill="#a78bfa"/>
+  <path d="M23 19H39M23 32H45M23 45H36" fill="none" stroke="#f4f7fb" stroke-width="4" stroke-linecap="round"/>
+  <path d="M49 7L52 15L60 18L52 21L49 29L46 21L38 18L46 15Z" fill="url(#accent)"/>
+</svg>

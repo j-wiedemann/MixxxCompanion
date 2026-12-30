@@ -1,0 +1,1317 @@
+
+msgid ""
+msgstr ""
+"Project-Id-Version:  Automixxx\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-30 02:51+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: automixxx_cli.py:106
+#, python-brace-format
+msgid "{count} day"
+msgid_plural "{count} days"
+msgstr[0] "{count} day"
+msgstr[1] "{count} days"
+
+#: automixxx_cli.py:109
+#, python-brace-format
+msgid "{count} hour"
+msgid_plural "{count} hours"
+msgstr[0] "{count} hour"
+msgstr[1] "{count} hours"
+
+#: automixxx_cli.py:112
+#, python-brace-format
+msgid "{count} minute"
+msgid_plural "{count} minutes"
+msgstr[0] "{count} minute"
+msgstr[1] "{count} minutes"
+
+#: automixxx_cli.py:115
+#, python-brace-format
+msgid "{count} second"
+msgid_plural "{count} seconds"
+msgstr[0] "{count} second"
+msgstr[1] "{count} seconds"
+
+#: automixxx_cli.py:164
+#, python-brace-format
+msgid "Cannot read Mixxx configuration {path}: {error}"
+msgstr "Cannot read Mixxx configuration {path}: {error}"
+
+#: automixxx_cli.py:953 automixxx_gui.py:505 automixxx_gui.py:2365
+msgid "Mixxx is open. Close it before writing the playlist."
+msgstr "Mixxx is open. Close it before writing the playlist."
+
+#: automixxx_cli.py:958
+msgid ""
+"Cannot determine whether Mixxx is running. Type 'yes' to confirm that "
+"Mixxx is closed: "
+msgstr ""
+"Cannot determine whether Mixxx is running. Type 'yes' to confirm that "
+"Mixxx is closed: "
+
+#: automixxx_cli.py:961 automixxx_cli.py:963
+msgid "Write cancelled; the database was not changed."
+msgstr "Write cancelled; the database was not changed."
+
+#: automixxx_cli.py:969 automixxx_gui.py:405
+#, python-brace-format
+msgid "Mixxx database not found: {path}"
+msgstr "Mixxx database not found: {path}"
+
+#: automixxx_cli.py:1025 automixxx_gui.py:1336
+msgid "This Mixxx database does not support track colors."
+msgstr "This Mixxx database does not support track colors."
+
+#: automixxx_cli.py:1044 automixxx_cli.py:1245
+#, python-brace-format
+msgid "Cannot write ({error}). Is Mixxx closed?"
+msgstr "Cannot write ({error}). Is Mixxx closed?"
+
+#: automixxx_cli.py:1064 automixxx_cli.py:1226
+#, python-brace-format
+msgid "Playlist #{playlist_id} not found."
+msgstr "Playlist #{playlist_id} not found."
+
+#: automixxx_cli.py:1068
+msgid "Playlist name or id is required."
+msgstr "Playlist name or id is required."
+
+#: automixxx_cli.py:1079
+#, python-brace-format
+msgid ""
+"Playlist '{name}' not found. Available playlists:\n"
+"  {names}"
+msgstr ""
+"Playlist '{name}' not found. Available playlists:\n"
+"  {names}"
+
+#: automixxx_cli.py:1083
+#, python-brace-format
+msgid ""
+"Playlist name '{name}' is ambiguous. Use --playlist-id with one of these "
+"ids: {ids}"
+msgstr ""
+"Playlist name '{name}' is ambiguous. Use --playlist-id with one of these "
+"ids: {ids}"
+
+#: automixxx_cli.py:1215 automixxx_gui.py:518
+msgid ""
+"The playlist has changed since it was loaded. Reload it and run the "
+"optimization again."
+msgstr ""
+"The playlist has changed since it was loaded. Reload it and run the "
+"optimization again."
+
+#: automixxx_cli.py:1229 automixxx_gui.py:510
+msgid "This playlist is locked in Mixxx."
+msgstr "This playlist is locked in Mixxx."
+
+#: automixxx_cli.py:1273
+#, python-brace-format
+msgid "{name} (optimized)"
+msgstr "{name} (optimized)"
+
+#: automixxx_cli.py:1277
+#, python-brace-format
+msgid "{name} (optimized {number})"
+msgstr "{name} (optimized {number})"
+
+#: automixxx_cli.py:1309 automixxx_gui.py:652
+msgid "Track"
+msgstr "Track"
+
+#: automixxx_cli.py:1309 automixxx_gui.py:652 automixxx_gui.py:730
+#: automixxx_gui.py:880 automixxx_gui.py:1218
+msgid "Key"
+msgstr "Key"
+
+#: automixxx_cli.py:1309 automixxx_gui.py:652 automixxx_gui.py:732
+#: automixxx_gui.py:882
+msgid "Genre"
+msgstr "Genre"
+
+#: automixxx_cli.py:1309 automixxx_gui.py:652
+msgid "Cost"
+msgstr "Cost"
+
+#: automixxx_cli.py:1320
+msgid "break"
+msgstr "break"
+
+#: automixxx_cli.py:1324
+#, python-brace-format
+msgid ""
+"Total cost: {total:.1f} | breaks (> {threshold:g}): {breaks} | average: "
+"{average:.2f}"
+msgstr ""
+"Total cost: {total:.1f} | breaks (> {threshold:g}): {breaks} | average: "
+"{average:.2f}"
+
+#: automixxx_cli.py:1354
+msgid "Self-test OK"
+msgstr "Self-test OK"
+
+#: automixxx_cli.py:1363
+#, python-brace-format
+msgid "invalid seed: {text}"
+msgstr "invalid seed: {text}"
+
+#: automixxx_cli.py:1371
+#, python-brace-format
+msgid "Starting track id {pt_id} was not found in this playlist."
+msgstr "Starting track id {pt_id} was not found in this playlist."
+
+#: automixxx_cli.py:1380
+#, python-brace-format
+msgid "Starting title '{title}' was not found in this playlist."
+msgstr "Starting title '{title}' was not found in this playlist."
+
+#: automixxx_cli.py:1384
+#, python-brace-format
+msgid ""
+"Starting title '{title}' is ambiguous. Use --start-id with one of these "
+"ids: {ids}"
+msgstr ""
+"Starting title '{title}' is ambiguous. Use --start-id with one of these "
+"ids: {ids}"
+
+#: automixxx_cli.py:1396
+msgid "Optimize the transitions in a Mixxx playlist."
+msgstr "Optimize the transitions in a Mixxx playlist."
+
+#: automixxx_cli.py:1398
+msgid "Mixxx playlist name"
+msgstr "Mixxx playlist name"
+
+#: automixxx_cli.py:1400
+msgid "Mixxx playlist id (for duplicate names)"
+msgstr "Mixxx playlist id (for duplicate names)"
+
+#: automixxx_cli.py:1402 automixxx_gui.py:2411
+msgid "path to mixxxdb.sqlite"
+msgstr "path to mixxxdb.sqlite"
+
+#: automixxx_cli.py:1405
+msgid "title of the track to place first (default: free)"
+msgstr "title of the track to place first (default: free)"
+
+#: automixxx_cli.py:1408
+msgid "playlist entry id (pt_id) of the track to place first"
+msgstr "playlist entry id (pt_id) of the track to place first"
+
+#: automixxx_cli.py:1410
+msgid "write the new order to Mixxx (automatic backup)"
+msgstr "write the new order to Mixxx (automatic backup)"
+
+#: automixxx_cli.py:1413
+msgid "confirm Mixxx is closed when its process status cannot be detected"
+msgstr "confirm Mixxx is closed when its process status cannot be detected"
+
+#: automixxx_cli.py:1415
+msgid "optimization duration in seconds (default: 10)"
+msgstr "optimization duration in seconds (default: 10)"
+
+#: automixxx_cli.py:1417
+msgid "seed displayed by a previous run, to reproduce the same order"
+msgstr "seed displayed by a previous run, to reproduce the same order"
+
+#: automixxx_cli.py:1419
+msgid "cost above which a transition is reported as a break"
+msgstr "cost above which a transition is reported as a break"
+
+#: automixxx_cli.py:1420
+msgid "key weight (default: 1)"
+msgstr "key weight (default: 1)"
+
+#: automixxx_cli.py:1421
+msgid "BPM weight (default: 1)"
+msgstr "BPM weight (default: 1)"
+
+#: automixxx_cli.py:1422
+msgid "genre weight (default: 1)"
+msgstr "genre weight (default: 1)"
+
+#: automixxx_cli.py:1424
+msgid "rating weight (default: 0.3, 0 = ignore)"
+msgstr "rating weight (default: 0.3, 0 = ignore)"
+
+#: automixxx_cli.py:1426
+msgid "run the self-test and exit"
+msgstr "run the self-test and exit"
+
+#: automixxx_cli.py:1433
+msgid "--playlist or --playlist-id is required"
+msgstr "--playlist or --playlist-id is required"
+
+#: automixxx_cli.py:1441
+#, python-brace-format
+msgid "Playlist '{name}': {count} track"
+msgid_plural "Playlist '{name}': {count} tracks"
+msgstr[0] "Playlist '{name}': {count} track"
+msgstr[1] "Playlist '{name}': {count} tracks"
+
+#: automixxx_cli.py:1444
+msgid "Not enough tracks to reorder."
+msgstr "Not enough tracks to reorder."
+
+#: automixxx_cli.py:1450
+#, python-brace-format
+msgid ""
+"Warning: {missing_key} without a key, {missing_bpm} without BPM (neutral "
+"cost applied)."
+msgstr ""
+"Warning: {missing_key} without a key, {missing_bpm} without BPM (neutral "
+"cost applied)."
+
+#: automixxx_cli.py:1455
+#, python-brace-format
+msgid "{count} DnB track with half-time BPM: doubled automatically."
+msgid_plural "{count} DnB tracks with half-time BPM: doubled automatically."
+msgstr[0] "{count} DnB track with half-time BPM: doubled automatically."
+msgstr[1] "{count} DnB tracks with half-time BPM: doubled automatically."
+
+#: automixxx_cli.py:1466 automixxx_gui.py:1795
+msgid "Current order"
+msgstr "Current order"
+
+#: automixxx_cli.py:1473
+#, python-brace-format
+msgid ""
+"\n"
+"Optimization ({time:.0f} s)..."
+msgstr ""
+"\n"
+"Optimization ({time:.0f} s)..."
+
+#: automixxx_cli.py:1476
+#, python-brace-format
+msgid ""
+"\n"
+"Optimization ({count} iteration)..."
+msgid_plural ""
+"\n"
+"Optimization ({count} iterations)..."
+msgstr[0] ""
+"\n"
+"Optimization ({count} iteration)..."
+msgstr[1] ""
+"\n"
+"Optimization ({count} iterations)..."
+
+#: automixxx_cli.py:1481 automixxx_gui.py:1796
+msgid "New order"
+msgstr "New order"
+
+#: automixxx_cli.py:1487
+#, python-brace-format
+msgid ""
+"\n"
+"Playlist updated in Mixxx. Backup: {backup}"
+msgstr ""
+"\n"
+"Playlist updated in Mixxx. Backup: {backup}"
+
+#: automixxx_cli.py:1489
+msgid ""
+"\n"
+"(Simulation: nothing was written. Add --write to apply.)"
+msgstr ""
+"\n"
+"(Simulation: nothing was written. Add --write to apply.)"
+
+#: automixxx_cli.py:1491
+#, python-brace-format
+msgid ""
+"\n"
+"Seed: {seed}-{done}  (reproduce this order: same options + --seed "
+"{seed}-{done})"
+msgstr ""
+"\n"
+"Seed: {seed}-{done}  (reproduce this order: same options + --seed "
+"{seed}-{done})"
+
+#: automixxx_gui.py:62
+msgid "Full Intro + Outro"
+msgstr "Full Intro + Outro"
+
+#: automixxx_gui.py:63
+msgid "Fade At Outro Start"
+msgstr "Fade At Outro Start"
+
+#: automixxx_gui.py:64
+msgid "Full Track"
+msgstr "Full Track"
+
+#: automixxx_gui.py:65
+msgid "Skip Silence"
+msgstr "Skip Silence"
+
+#: automixxx_gui.py:66
+msgid "Skip Silence Start Full Volume"
+msgstr "Skip Silence Start Full Volume"
+
+#: automixxx_gui.py:69
+msgid "Main cue"
+msgstr "Main cue"
+
+#: automixxx_gui.py:70
+msgid "Beginning"
+msgstr "Beginning"
+
+#: automixxx_gui.py:71
+msgid "First sound"
+msgstr "First sound"
+
+#: automixxx_gui.py:72
+msgid "Intro start"
+msgstr "Intro start"
+
+#: automixxx_gui.py:73
+msgid "First hotcue"
+msgstr "First hotcue"
+
+#: automixxx_gui.py:96
+msgid ""
+"Cannot update saved optimization presets. Close other Automixxx windows "
+"and check settings permissions."
+msgstr ""
+"Cannot update saved optimization presets. Close other Automixxx windows "
+"and check settings permissions."
+
+#: automixxx_gui.py:99
+msgid ""
+"Cannot update optimization history. Close other Automixxx windows and "
+"check settings permissions."
+msgstr ""
+"Cannot update optimization history. Close other Automixxx windows and "
+"check settings permissions."
+
+#: automixxx_gui.py:217
+msgid "Preset name cannot be empty."
+msgstr "Preset name cannot be empty."
+
+#: automixxx_gui.py:222
+msgid "Invalid optimization preset."
+msgstr "Invalid optimization preset."
+
+#: automixxx_gui.py:423
+#, python-brace-format
+msgid "Cannot read: {error}"
+msgstr "Cannot read: {error}"
+
+#: automixxx_gui.py:435 automixxx_gui.py:467
+#, python-brace-format
+msgid "Database error: {error}"
+msgstr "Database error: {error}"
+
+#: automixxx_gui.py:483 automixxx_gui.py:1343
+msgid "Mixxx is open. Close it before writing library colors."
+msgstr "Mixxx is open. Close it before writing library colors."
+
+#: automixxx_gui.py:486 automixxx_gui.py:508
+msgid ""
+"Mixxx running status is unknown. Confirm that Mixxx is closed before "
+"writing."
+msgstr ""
+"Mixxx running status is unknown. Confirm that Mixxx is closed before "
+"writing."
+
+#: automixxx_gui.py:533
+msgid "Write to Mixxx"
+msgstr "Write to Mixxx"
+
+#: automixxx_gui.py:535
+msgid "How should the new order be written to Mixxx?"
+msgstr "How should the new order be written to Mixxx?"
+
+#: automixxx_gui.py:537
+msgid ""
+"Creating a copy leaves the original playlist unchanged. Write in place "
+"replaces its order. A database backup is created before writing."
+msgstr ""
+"Creating a copy leaves the original playlist unchanged. Write in place "
+"replaces its order. A database backup is created before writing."
+
+#: automixxx_gui.py:542
+msgid "Create a copy"
+msgstr "Create a copy"
+
+#: automixxx_gui.py:544
+msgid "Write in place"
+msgstr "Write in place"
+
+#: automixxx_gui.py:558
+msgid "Confirm Mixxx is closed"
+msgstr "Confirm Mixxx is closed"
+
+#: automixxx_gui.py:559
+msgid ""
+"Cannot determine whether Mixxx is running.\n"
+"Confirm that Mixxx is closed before writing."
+msgstr ""
+"Cannot determine whether Mixxx is running.\n"
+"Confirm that Mixxx is closed before writing."
+
+#: automixxx_gui.py:567
+#, python-brace-format
+msgid "{name} ({size}){locked}"
+msgstr "{name} ({size}){locked}"
+
+#: automixxx_gui.py:568
+msgid " [locked]"
+msgstr " [locked]"
+
+#: automixxx_gui.py:652 automixxx_gui.py:733 automixxx_gui.py:884
+msgid "Rating"
+msgstr "Rating"
+
+#: automixxx_gui.py:681
+msgid "Break with the previous track"
+msgstr "Break with the previous track"
+
+#: automixxx_gui.py:692
+#, python-brace-format
+msgid "Total cost: {total:.1f} | breaks: {breaks} | average: {average:.2f}"
+msgstr "Total cost: {total:.1f} | breaks: {breaks} | average: {average:.2f}"
+
+#: automixxx_gui.py:708 automixxx_gui.py:713
+msgid "Select a track to see its cost details."
+msgstr "Select a track to see its cost details."
+
+#: automixxx_gui.py:719
+msgid "The first track has no incoming transition cost."
+msgstr "The first track has no incoming transition cost."
+
+#: automixxx_gui.py:725
+#, python-brace-format
+msgid "Transition: {previous} → {track}"
+msgstr "Transition: {previous} → {track}"
+
+#: automixxx_gui.py:727
+#, python-brace-format
+msgid "Total cost: {total:.2f}"
+msgstr "Total cost: {total:.2f}"
+
+#: automixxx_gui.py:738
+#, python-brace-format
+msgid ""
+"{component} ({previous} → {current}): {value:.2f} × weight {weight:g} = "
+"{cost:.2f}"
+msgstr ""
+"{component} ({previous} → {current}): {value:.2f} × weight {weight:g} = "
+"{cost:.2f}"
+
+#: automixxx_gui.py:862
+msgid ""
+"Statistics use the saved playlist order and count repeated entries. "
+"AutoDJ time is an estimate at normal playback rate with available audio "
+"files, without manual seeks or live edits, and uses raw cue positions "
+"without beat-grid quantization; the last track plays to its stored end."
+msgstr ""
+"Statistics use the saved playlist order and count repeated entries. "
+"AutoDJ time is an estimate at normal playback rate with available audio "
+"files, without manual seeks or live edits, and uses raw cue positions "
+"without beat-grid quantization; the last track plays to its stored end."
+
+#: automixxx_gui.py:867 automixxx_gui.py:1214
+msgid "Refresh statistics"
+msgstr "Refresh statistics"
+
+#: automixxx_gui.py:868
+msgid "Playlist overview"
+msgstr "Playlist overview"
+
+#: automixxx_gui.py:870
+msgid "Playlist entries"
+msgstr "Playlist entries"
+
+#: automixxx_gui.py:870
+msgid "Total track time"
+msgstr "Total track time"
+
+#: automixxx_gui.py:871
+msgid "Estimated AutoDJ time"
+msgstr "Estimated AutoDJ time"
+
+#: automixxx_gui.py:871
+msgid "Track time − AutoDJ time"
+msgstr "Track time − AutoDJ time"
+
+#: automixxx_gui.py:872
+msgid "Average entry time"
+msgstr "Average entry time"
+
+#: automixxx_gui.py:872
+msgid "BPM (min / average / max)"
+msgstr "BPM (min / average / max)"
+
+#: automixxx_gui.py:873
+msgid "Missing metadata"
+msgstr "Missing metadata"
+
+#: automixxx_gui.py:873
+msgid "Intro / outro / hotcue coverage"
+msgstr "Intro / outro / hotcue coverage"
+
+#: automixxx_gui.py:874
+msgid "AutoDJ transition mode"
+msgstr "AutoDJ transition mode"
+
+#: automixxx_gui.py:874
+msgid "Fixed transition time"
+msgstr "Fixed transition time"
+
+#: automixxx_gui.py:875
+msgid "First-track cue recall"
+msgstr "First-track cue recall"
+
+#: automixxx_gui.py:875
+msgid "Short entries skipped by AutoDJ"
+msgstr "Short entries skipped by AutoDJ"
+
+#: automixxx_gui.py:876
+msgid "Total crossfade / silence"
+msgstr "Total crossfade / silence"
+
+#: automixxx_gui.py:876
+msgid "Unique genres"
+msgstr "Unique genres"
+
+#: automixxx_gui.py:880 automixxx_gui.py:882 automixxx_gui.py:884
+msgid "Entries"
+msgstr "Entries"
+
+#: automixxx_gui.py:880 automixxx_gui.py:882 automixxx_gui.py:884
+#: automixxx_gui.py:1218
+msgid "Percentage"
+msgstr "Percentage"
+
+#: automixxx_gui.py:880
+msgid "Track time"
+msgstr "Track time"
+
+#: automixxx_gui.py:886
+msgid "Transition"
+msgstr "Transition"
+
+#: automixxx_gui.py:886
+msgid "Overlap"
+msgstr "Overlap"
+
+#: automixxx_gui.py:886
+msgid "Gap"
+msgstr "Gap"
+
+#: automixxx_gui.py:887
+msgid "Outgoing fade"
+msgstr "Outgoing fade"
+
+#: automixxx_gui.py:887
+msgid "Incoming start"
+msgstr "Incoming start"
+
+#: automixxx_gui.py:887
+msgid "Basis"
+msgstr "Basis"
+
+#: automixxx_gui.py:888 automixxx_gui.py:1436
+msgid "Genres"
+msgstr "Genres"
+
+#: automixxx_gui.py:890
+msgid ""
+"Individual genres are counted at most once per entry. Percentages use "
+"total entries and can total more than 100 %."
+msgstr ""
+"Individual genres are counted at most once per entry. Percentages use "
+"total entries and can total more than 100 %."
+
+#: automixxx_gui.py:892
+msgid "Ratings"
+msgstr "Ratings"
+
+#: automixxx_gui.py:893
+msgid "Harmonic keys"
+msgstr "Harmonic keys"
+
+#: automixxx_gui.py:894
+msgid "Genres and ratings"
+msgstr "Genres and ratings"
+
+#: automixxx_gui.py:895
+msgid "AutoDJ transitions"
+msgstr "AutoDJ transitions"
+
+#: automixxx_gui.py:906
+msgid "No playlist selected. Select one in Playlist optimizer."
+msgstr "No playlist selected. Select one in Playlist optimizer."
+
+#: automixxx_gui.py:909
+#, python-brace-format
+msgid "Playlist: {name}"
+msgstr "Playlist: {name}"
+
+#: automixxx_gui.py:970
+msgid ""
+"Configuration file not found; using Mixxx defaults for AutoDJ and first-"
+"track cue recall."
+msgstr ""
+"Configuration file not found; using Mixxx defaults for AutoDJ and first-"
+"track cue recall."
+
+#: automixxx_gui.py:974
+msgid "The database has no usable cues table; cue-based timing is unavailable."
+msgstr "The database has no usable cues table; cue-based timing is unavailable."
+
+#: automixxx_gui.py:978
+#, python-brace-format
+msgid ""
+"{count} track has cues but no valid sample rate; its cue times are "
+"unavailable."
+msgid_plural ""
+"{count} tracks have cues but no valid sample rate; their cue times are "
+"unavailable."
+msgstr[0] ""
+"{count} track has cues but no valid sample rate; its cue times are "
+"unavailable."
+msgstr[1] ""
+"{count} tracks have cues but no valid sample rate; their cue times are "
+"unavailable."
+
+#: automixxx_gui.py:984
+#, python-brace-format
+msgid "{count} entry shorter than 0.2 seconds is skipped in the AutoDJ estimate."
+msgid_plural ""
+"{count} entries shorter than 0.2 seconds are skipped in the AutoDJ "
+"estimate."
+msgstr[0] "{count} entry shorter than 0.2 seconds is skipped in the AutoDJ estimate."
+msgstr[1] ""
+"{count} entries shorter than 0.2 seconds are skipped in the AutoDJ "
+"estimate."
+
+#: automixxx_gui.py:1018
+#, python-brace-format
+msgid "{count} entry ({unique} unique)"
+msgid_plural "{count} entries ({unique} unique)"
+msgstr[0] "{count} entry ({unique} unique)"
+msgstr[1] "{count} entries ({unique} unique)"
+
+#: automixxx_gui.py:1022
+#, python-brace-format
+msgid "{sign}{duration}"
+msgstr "{sign}{duration}"
+
+#: automixxx_gui.py:1028
+#, python-brace-format
+msgid "{minimum:.1f} / {average:.1f} / {maximum:.1f} BPM"
+msgstr "{minimum:.1f} / {average:.1f} / {maximum:.1f} BPM"
+
+#: automixxx_gui.py:1032
+#, python-brace-format
+msgid ""
+"Artist: {artist} | Title: {title} | Genre: {genre} | Rating: {rating} | "
+"Key: {key} | BPM: {bpm} | Duration: {duration}"
+msgstr ""
+"Artist: {artist} | Title: {title} | Genre: {genre} | Rating: {rating} | "
+"Key: {key} | BPM: {bpm} | Duration: {duration}"
+
+#: automixxx_gui.py:1036
+#, python-brace-format
+msgid ""
+"Intro: {intro} ({intro_complete} complete) | Outro: {outro} "
+"({outro_complete} complete) | Hotcues: {hotcues}"
+msgstr ""
+"Intro: {intro} ({intro_complete} complete) | Outro: {outro} "
+"({outro_complete} complete) | Hotcues: {hotcues}"
+
+#: automixxx_gui.py:1045
+#, python-brace-format
+msgid "Unknown mode ({mode}); Full Track behavior"
+msgstr "Unknown mode ({mode}); Full Track behavior"
+
+#: automixxx_gui.py:1050
+#, python-brace-format
+msgid "Unknown cue recall ({mode}); Beginning"
+msgstr "Unknown cue recall ({mode}); Beginning"
+
+#: automixxx_gui.py:1053
+#, python-brace-format
+msgid "{count} entry"
+msgid_plural "{count} entries"
+msgstr[0] "{count} entry"
+msgstr[1] "{count} entries"
+
+#: automixxx_gui.py:1065
+#, python-brace-format
+msgid "{seconds:g} s"
+msgstr "{seconds:g} s"
+
+#: automixxx_gui.py:1068
+#, python-brace-format
+msgid "{overlap} / {gap}"
+msgstr "{overlap} / {gap}"
+
+#: automixxx_gui.py:1086 automixxx_gui.py:1262
+msgid "No key"
+msgstr "No key"
+
+#: automixxx_gui.py:1107
+msgid "No genre"
+msgstr "No genre"
+
+#: automixxx_gui.py:1119
+msgid "Unrated"
+msgstr "Unrated"
+
+#: automixxx_gui.py:1120
+#, python-brace-format
+msgid "{count} star"
+msgid_plural "{count} stars"
+msgstr[0] "{count} star"
+msgstr[1] "{count} stars"
+
+#: automixxx_gui.py:1133
+msgid "Intro/outro"
+msgstr "Intro/outro"
+
+#: automixxx_gui.py:1133
+msgid "Fixed time"
+msgstr "Fixed time"
+
+#: automixxx_gui.py:1134
+#, python-brace-format
+msgid "{previous} → {track}"
+msgstr "{previous} → {track}"
+
+#: automixxx_gui.py:1141 automixxx_gui.py:1142
+#, python-brace-format
+msgid "{seconds:.2f} s"
+msgstr "{seconds:.2f} s"
+
+#: automixxx_gui.py:1143
+#, python-brace-format
+msgid "{begin:.2f} – {end:.2f} s"
+msgstr "{begin:.2f} – {end:.2f} s"
+
+#: automixxx_gui.py:1145
+#, python-brace-format
+msgid "{start:.2f} s"
+msgstr "{start:.2f} s"
+
+#: automixxx_gui.py:1211
+msgid ""
+"Statistics include every visible track in the Mixxx library. Harmonic "
+"colors follow the Camelot wheel; applying them clears the color of tracks"
+" without a valid key."
+msgstr ""
+"Statistics include every visible track in the Mixxx library. Harmonic "
+"colors follow the Camelot wheel; applying them clears the color of tracks"
+" without a valid key."
+
+#: automixxx_gui.py:1215
+msgid "Apply harmonic colors…"
+msgstr "Apply harmonic colors…"
+
+#: automixxx_gui.py:1216
+msgid "Library statistics"
+msgstr "Library statistics"
+
+#: automixxx_gui.py:1218
+msgid "Color"
+msgstr "Color"
+
+#: automixxx_gui.py:1218
+msgid "Tracks"
+msgstr "Tracks"
+
+#: automixxx_gui.py:1229
+msgid "Total tracks"
+msgstr "Total tracks"
+
+#: automixxx_gui.py:1229
+msgid "Total length"
+msgstr "Total length"
+
+#: automixxx_gui.py:1230
+msgid "With harmonic key"
+msgstr "With harmonic key"
+
+#: automixxx_gui.py:1230
+msgid "Without harmonic key"
+msgstr "Without harmonic key"
+
+#: automixxx_gui.py:1241 automixxx_gui.py:2217
+#, python-brace-format
+msgid "{count} track"
+msgid_plural "{count} tracks"
+msgstr[0] "{count} track"
+msgstr[1] "{count} tracks"
+
+#: automixxx_gui.py:1243
+#, python-brace-format
+msgid "{count} ({percent:.1f} %)"
+msgstr "{count} ({percent:.1f} %)"
+
+#: automixxx_gui.py:1346
+msgid ""
+"Apply harmonic colors to the entire Mixxx library?\n"
+"Tracks without a valid key will have their color cleared.\n"
+"A database backup is created before writing."
+msgstr ""
+"Apply harmonic colors to the entire Mixxx library?\n"
+"Tracks without a valid key will have their color cleared.\n"
+"A database backup is created before writing."
+
+#: automixxx_gui.py:1349
+msgid "Apply harmonic colors"
+msgstr "Apply harmonic colors"
+
+#: automixxx_gui.py:1365
+#, python-brace-format
+msgid ""
+"Library colors updated: {changed} changed, {colored} colored, {cleared} "
+"cleared.\n"
+"Backup: {backup}"
+msgstr ""
+"Library colors updated: {changed} changed, {colored} colored, {cleared} "
+"cleared.\n"
+"Backup: {backup}"
+
+#: automixxx_gui.py:1431
+msgid "Mixxx database"
+msgstr "Mixxx database"
+
+#: automixxx_gui.py:1432 automixxx_gui.py:1435
+msgid "Browse…"
+msgstr "Browse…"
+
+#: automixxx_gui.py:1433
+msgid "Reload"
+msgstr "Reload"
+
+#: automixxx_gui.py:1434
+msgid "Mixxx configuration"
+msgstr "Mixxx configuration"
+
+#: automixxx_gui.py:1437
+msgid "Separator"
+msgstr "Separator"
+
+#: automixxx_gui.py:1439
+msgid "Character used to separate multiple genres in track metadata."
+msgstr "Character used to separate multiple genres in track metadata."
+
+#: automixxx_gui.py:1440
+msgid "Apply"
+msgstr "Apply"
+
+#: automixxx_gui.py:1441
+msgid "Theme"
+msgstr "Theme"
+
+#: automixxx_gui.py:1442
+msgid "Language"
+msgstr "Language"
+
+#: automixxx_gui.py:1628
+msgid "Playlist optimizer"
+msgstr "Playlist optimizer"
+
+#: automixxx_gui.py:1631
+msgid "Playlist statistics"
+msgstr "Playlist statistics"
+
+#: automixxx_gui.py:1634
+msgid "Mixxx library utilities"
+msgstr "Mixxx library utilities"
+
+#: automixxx_gui.py:1638 automixxx_harmonic_wheel.py:163
+msgid "Harmonic wheel"
+msgstr "Harmonic wheel"
+
+#: automixxx_gui.py:1650
+msgid "Settings"
+msgstr "Settings"
+
+#: automixxx_gui.py:1765
+msgid "Filter playlists…"
+msgstr "Filter playlists…"
+
+#: automixxx_gui.py:1766
+msgid "Playlists"
+msgstr "Playlists"
+
+#: automixxx_gui.py:1767
+msgid "random"
+msgstr "random"
+
+#: automixxx_gui.py:1769
+msgid ""
+"SEED or SEED-ITERATIONS, like --seed. With an iteration count, the "
+"duration is ignored."
+msgstr ""
+"SEED or SEED-ITERATIONS, like --seed. With an iteration count, the "
+"duration is ignored."
+
+#: automixxx_gui.py:1771
+msgid "Copy seed"
+msgstr "Copy seed"
+
+#: automixxx_gui.py:1773
+msgid "Copy the complete seed, including its iteration count."
+msgstr "Copy the complete seed, including its iteration count."
+
+#: automixxx_gui.py:1774
+msgid "Options"
+msgstr "Options"
+
+#: automixxx_gui.py:1775
+msgid "Preset"
+msgstr "Preset"
+
+#: automixxx_gui.py:1776
+msgid "Select a preset…"
+msgstr "Select a preset…"
+
+#: automixxx_gui.py:1778
+msgid "Apply a saved duration, seed, weights, and break threshold."
+msgstr "Apply a saved duration, seed, weights, and break threshold."
+
+#: automixxx_gui.py:1779
+msgid "Save…"
+msgstr "Save…"
+
+#: automixxx_gui.py:1781
+msgid "Save the current options or update an existing preset."
+msgstr "Save the current options or update an existing preset."
+
+#: automixxx_gui.py:1782
+msgid "Delete"
+msgstr "Delete"
+
+#: automixxx_gui.py:1783
+msgid "History"
+msgstr "History"
+
+#: automixxx_gui.py:1784
+msgid "Generated optimizations…"
+msgstr "Generated optimizations…"
+
+#: automixxx_gui.py:1786
+msgid ""
+"Select a completed optimization to load its playlist, seed, options, and "
+"saved order."
+msgstr ""
+"Select a completed optimization to load its playlist, seed, options, and "
+"saved order."
+
+#: automixxx_gui.py:1787 automixxx_harmonic_wheel.py:436
+msgid "Clear"
+msgstr "Clear"
+
+#: automixxx_gui.py:1788 automixxx_gui.py:1946
+msgid "Clear optimization history"
+msgstr "Clear optimization history"
+
+#: automixxx_gui.py:1790
+msgid "First track"
+msgstr "First track"
+
+#: automixxx_gui.py:1790
+msgid "Duration"
+msgstr "Duration"
+
+#: automixxx_gui.py:1790
+msgid "Seed"
+msgstr "Seed"
+
+#: automixxx_gui.py:1790
+msgid "Key weight"
+msgstr "Key weight"
+
+#: automixxx_gui.py:1791
+msgid "BPM weight"
+msgstr "BPM weight"
+
+#: automixxx_gui.py:1791
+msgid "Genre weight"
+msgstr "Genre weight"
+
+#: automixxx_gui.py:1791
+msgid "Rating weight"
+msgstr "Rating weight"
+
+#: automixxx_gui.py:1792
+msgid "Break threshold"
+msgstr "Break threshold"
+
+#: automixxx_gui.py:1799
+msgid "Optimize"
+msgstr "Optimize"
+
+#: automixxx_gui.py:1800
+msgid "Stop"
+msgstr "Stop"
+
+#: automixxx_gui.py:1801
+msgid "Write to Mixxx…"
+msgstr "Write to Mixxx…"
+
+#: automixxx_gui.py:1803 automixxx_gui.py:1804
+msgid "System"
+msgstr "System"
+
+#: automixxx_gui.py:1819 automixxx_gui.py:2205
+msgid "(free)"
+msgstr "(free)"
+
+#: automixxx_gui.py:1867
+#, python-brace-format
+msgid "{created} | {playlist} | {seed}"
+msgstr "{created} | {playlist} | {seed}"
+
+#: automixxx_gui.py:1908
+msgid "Open the database used for this history entry before loading it."
+msgstr "Open the database used for this history entry before loading it."
+
+#: automixxx_gui.py:1918
+msgid "The playlist from this history entry is no longer available."
+msgstr "The playlist from this history entry is no longer available."
+
+#: automixxx_gui.py:1935
+#, python-brace-format
+msgid "History loaded: {seed}. Saved order restored."
+msgstr "History loaded: {seed}. Saved order restored."
+
+#: automixxx_gui.py:1937
+#, python-brace-format
+msgid "History loaded: {seed}. Click Optimize to reproduce it."
+msgstr "History loaded: {seed}. Click Optimize to reproduce it."
+
+#: automixxx_gui.py:1947
+msgid "Delete all generated optimization history?"
+msgstr "Delete all generated optimization history?"
+
+#: automixxx_gui.py:1996
+msgid "Save optimization preset"
+msgstr "Save optimization preset"
+
+#: automixxx_gui.py:1996
+msgid "Preset name"
+msgstr "Preset name"
+
+#: automixxx_gui.py:2008
+msgid "Replace optimization preset"
+msgstr "Replace optimization preset"
+
+#: automixxx_gui.py:2009
+#, python-brace-format
+msgid "Replace preset \"{name}\" with the current options?"
+msgstr "Replace preset \"{name}\" with the current options?"
+
+#: automixxx_gui.py:2025
+msgid "Delete optimization preset"
+msgstr "Delete optimization preset"
+
+#: automixxx_gui.py:2026
+#, python-brace-format
+msgid "Delete the preset \"{name}\"?"
+msgstr "Delete the preset \"{name}\"?"
+
+#: automixxx_gui.py:2069
+#, python-brace-format
+msgid "Playlist copy created: {name}. Backup: {backup}"
+msgstr "Playlist copy created: {name}. Backup: {backup}"
+
+#: automixxx_gui.py:2072
+#, python-brace-format
+msgid "Playlist updated. Backup: {backup}"
+msgstr "Playlist updated. Backup: {backup}"
+
+#: automixxx_gui.py:2102
+msgid "Choose mixxxdb.sqlite"
+msgstr "Choose mixxxdb.sqlite"
+
+#: automixxx_gui.py:2103
+msgid "SQLite database (*.sqlite);;All files (*)"
+msgstr "SQLite database (*.sqlite);;All files (*)"
+
+#: automixxx_gui.py:2110
+msgid "Choose Mixxx configuration"
+msgstr "Choose Mixxx configuration"
+
+#: automixxx_gui.py:2111
+msgid "Mixxx configuration (*.cfg);;All files (*)"
+msgstr "Mixxx configuration (*.cfg);;All files (*)"
+
+#: automixxx_gui.py:2124
+msgid "Genre separator must be exactly one character."
+msgstr "Genre separator must be exactly one character."
+
+#: automixxx_gui.py:2195
+msgid "Select a playlist."
+msgstr "Select a playlist."
+
+#: automixxx_gui.py:2219
+msgid "not enough tracks to reorder"
+msgstr "not enough tracks to reorder"
+
+#: automixxx_gui.py:2225
+#, python-brace-format
+msgid "{count} without a key"
+msgid_plural "{count} without keys"
+msgstr[0] "{count} without a key"
+msgstr[1] "{count} without keys"
+
+#: automixxx_gui.py:2228
+#, python-brace-format
+msgid "{count} without BPM"
+msgstr "{count} without BPM"
+
+#: automixxx_gui.py:2231
+#, python-brace-format
+msgid "{count} DnB track with doubled BPM"
+msgid_plural "{count} DnB tracks with doubled BPM"
+msgstr[0] "{count} DnB track with doubled BPM"
+msgstr[1] "{count} DnB tracks with doubled BPM"
+
+#: automixxx_gui.py:2269
+msgid "Searching for a first order…"
+msgstr "Searching for a first order…"
+
+#: automixxx_gui.py:2297
+#, python-brace-format
+msgid "Iterations: {done} | best cost: {cost:.1f}"
+msgstr "Iterations: {done} | best cost: {cost:.1f}"
+
+#: automixxx_gui.py:2337
+#, python-brace-format
+msgid ""
+"Seed: {seed}-{done}  (key weight {key:g}, BPM {bpm:g}, genre {genre:g}, "
+"rating {rating:g})"
+msgstr ""
+"Seed: {seed}-{done}  (key weight {key:g}, BPM {bpm:g}, genre {genre:g}, "
+"rating {rating:g})"
+
+#: automixxx_gui.py:2345
+msgid "Optimization cancelled before a first result."
+msgstr "Optimization cancelled before a first result."
+
+#: automixxx_gui.py:2348
+msgid "Optimization failed."
+msgstr "Optimization failed."
+
+#: automixxx_gui.py:2390
+msgid "The new playlist could not be loaded. Reload the database."
+msgstr "The new playlist could not be loaded. Reload the database."
+
+#: automixxx_gui.py:2409
+msgid "Automixxx graphical interface."
+msgstr "Automixxx graphical interface."
+
+#: automixxx_harmonic_wheel.py:27
+msgid "Main (rel, dom, sub-dom)"
+msgstr "Main (rel, dom, sub-dom)"
+
+#: automixxx_harmonic_wheel.py:28
+msgid "Compatible"
+msgstr "Compatible"
+
+#: automixxx_harmonic_wheel.py:29
+msgid "Energy Boost"
+msgstr "Energy Boost"
+
+#: automixxx_harmonic_wheel.py:30
+msgid "Compatible + Energy Boost"
+msgstr "Compatible + Energy Boost"
+
+#: automixxx_harmonic_wheel.py:31
+msgid "Close Enough"
+msgstr "Close Enough"
+
+#: automixxx_harmonic_wheel.py:32
+msgid "Semi-tone"
+msgstr "Semi-tone"
+
+#: automixxx_harmonic_wheel.py:33
+msgid "Whole Tone"
+msgstr "Whole Tone"
+
+#: automixxx_harmonic_wheel.py:36
+msgid ""
+"The harmonic wheel artwork could not be loaded. Other activities are "
+"still available."
+msgstr ""
+"The harmonic wheel artwork could not be loaded. Other activities are "
+"still available."
+
+#: automixxx_harmonic_wheel.py:165
+msgid ""
+"Use the arrow keys to choose a key, Enter or Space to select it, and "
+"Escape to clear the selection."
+msgstr ""
+"Use the arrow keys to choose a key, Enter or Space to select it, and "
+"Escape to clear the selection."
+
+#: automixxx_harmonic_wheel.py:417
+msgid "No key selected."
+msgstr "No key selected."
+
+#: automixxx_harmonic_wheel.py:419
+msgid "Click a key on the wheel, or use the arrow keys and Enter."
+msgstr "Click a key on the wheel, or use the arrow keys and Enter."
+
+#: automixxx_harmonic_wheel.py:421
+msgid "minor"
+msgstr "minor"
+
+#: automixxx_harmonic_wheel.py:422
+msgid "major"
+msgstr "major"
+
+#: automixxx_harmonic_wheel.py:423
+#, python-brace-format
+msgid "{camelot} — {pitch} {quality}"
+msgstr "{camelot} — {pitch} {quality}"
+
+#: automixxx_harmonic_wheel.py:427
+#, python-brace-format
+msgid "Highlighted keys: {keys}"
+msgstr "Highlighted keys: {keys}"
+
+#: automixxx_harmonic_wheel.py:432
+msgid ""
+"Explore harmonic mixing offline. Click a key to highlight relationships "
+"for the selected mode. This reference is independent of the playlist "
+"optimizer's cost model."
+msgstr ""
+"Explore harmonic mixing offline. Click a key to highlight relationships "
+"for the selected mode. This reference is independent of the playlist "
+"optimizer's cost model."
+
+#: automixxx_harmonic_wheel.py:435
+msgid "Relationship mode"
+msgstr "Relationship mode"
+
+#: automixxx_harmonic_wheel.py:437
+msgid "Key details"
+msgstr "Key details"
+
+#~ msgid "--playlist is required"
+#~ msgstr "--playlist is required"
+
+#~ msgid "Starting title '{title}' not found: free start."
+#~ msgstr "Starting title '{title}' not found: free start."
+
+#~ msgid "Make sure Mixxx is properly closed."
+#~ msgstr "Make sure Mixxx is properly closed."

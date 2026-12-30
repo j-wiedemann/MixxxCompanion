@@ -1,0 +1,53 @@
+Mixxx Deere and LateNight theme colors
+======================================
+
+Reviewed upstream revision
+--------------------------
+Mixxx commit c639375e5bfe3a642beda3ee8a7572a26c51b11f
+Repository: https://github.com/mixxxdj/mixxx
+Pinned source tree: https://github.com/mixxxdj/mixxx/tree/c639375e5bfe3a642beda3ee8a7572a26c51b11f
+
+Deere
+-----
+Authors listed by the skin: RJ Ryan, S.Brandt
+Copyright notice in style.qss: Copyright (C) 2014-2026 Mixxx development team
+License declared by skin.xml and style.qss:
+Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Pinned sources:
+https://github.com/mixxxdj/mixxx/blob/c639375e5bfe3a642beda3ee8a7572a26c51b11f/res/skins/Deere/skin.xml
+https://github.com/mixxxdj/mixxx/blob/c639375e5bfe3a642beda3ee8a7572a26c51b11f/res/skins/Deere/style.qss
+
+LateNight
+---------
+Authors listed by the skin: owilliams, ronso0
+Copyright notice in skin.xml: Copyright (C) 2014-2026 Mixxx development team
+License declared by skin.xml:
+Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Pinned sources:
+https://github.com/mixxxdj/mixxx/blob/c639375e5bfe3a642beda3ee8a7572a26c51b11f/res/skins/LateNight/skin.xml
+https://github.com/mixxxdj/mixxx/blob/c639375e5bfe3a642beda3ee8a7572a26c51b11f/res/skins/LateNight/style.qss
+https://github.com/mixxxdj/mixxx/blob/c639375e5bfe3a642beda3ee8a7572a26c51b11f/res/skins/LateNight/style_palemoon.qss
+https://github.com/mixxxdj/mixxx/blob/c639375e5bfe3a642beda3ee8a7572a26c51b11f/res/skins/LateNight/style_classic.qss
+
+Adaptation notice
+-----------------
+Automixxx reuses only color values from these skins. The values were
+reorganized into named Theme tuples and applied to Automixxx's own Qt widgets.
+The harmonic wheel references the LateNight theme colors for its highlights.
+No Mixxx skin images, icons, layout XML, or stylesheets are copied.
+
+automixxx_themes.py, including these adapted color values, is licensed under
+Creative Commons Attribution-ShareAlike 3.0 Unported:
+https://creativecommons.org/licenses/by-sa/3.0/
+
+The Mixxx repository's GPL-2.0-or-later license applies to its own code; it
+does not replace the separate CC BY-SA 3.0 license declared by these skins.
+Original Automixxx code is licensed under GPL-2.0-or-later as described in
+README.md and LICENSE, except for the per-file exception above.
+
+This attribution does not imply endorsement by the Mixxx development team or
+the skin authors.
